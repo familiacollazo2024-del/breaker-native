@@ -121,6 +121,15 @@ O port é de **Fernando Collazo** e **Claude Opus 5**, Natal de 2026.
 
 ## Licença
 
-O código deste repositório ainda não tem uma licença escolhida, o que
-significa que todos os direitos sobre ele estão reservados. Os dados
-do jogo original não são nossos e nenhuma licença daqui os alcança.
+O **código deste repositório** está sob a licença
+[MIT](LICENSE) — use, modifique e redistribua à vontade, mantendo o
+aviso de copyright.
+
+A licença cobre o que está aqui, e só isso. Ela **não alcança os dados
+do jogo original**, que não são nossos para licenciar: o cenário, a
+música, a tela de carregamento e os dígitos continuam de C. Kramer e
+da Radarsoft, e nenhum deles está neste repositório. Montá-los a
+partir do seu disquete é coisa sua; redistribuí-los, também.
+
+A fonte do texto em `tools/gen_font_text.py` é desenhada aqui, não
+extraída, e portanto é MIT como o resto.
