@@ -1,0 +1,37 @@
+# TUDO O QUE VEM DO DISCO DE 1987.
+#
+# Estes arquivos sao montados por tools/extract.py a partir do seu
+# proprio disquete do Breaker. Nao sao nossos e nao entram aqui. Se
+# algum dia um deles aparecer num `git status`, e porque a regra
+# abaixo deixou de cobri-lo - e isso e um defeito a consertar, nao um
+# arquivo a versionar.
+src/data/bn_font_digits.c
+src/data/bn_music_data.c
+src/data/bn_music_notes.c
+src/data/bn_rff_data.c
+src/data/bn_rff_data.h
+src/data/bn_map_vd1.inc
+src/data/bn_map_vd2.inc
+src/game/bn_game_map_initial.h
+
+# A fonte do texto e desenhada em tools/gen_font_text.py, nao extraida,
+# mas tambem e gerada: fica fora para que haja uma unica fonte da
+# verdade, a ferramenta.
+src/data/bn_font_text.c
+src/data/bn_font_text.h
+
+# Qualquer arquivo do disco original que alguem deixe cair aqui.
+*.PRG
+*.RFF
+*.TIT
+*.VD1
+*.VD2
+*.BRK
+
+# Resultado do build.
+Breaker
+*.adf
+*.o
+build.log
+__pycache__/
+*.pyc
