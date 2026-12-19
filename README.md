@@ -88,6 +88,16 @@ O [`ROADMAP.md`](ROADMAP.md) tem o resto, item por item, com as
 medidas que decidiram cada um — inclusive as que provaram que eu
 estava errado.
 
+## Como o jogo foi lido
+
+O programa de Z80 foi desmontado e documentado antes de uma linha de C
+ser escrita. Esse trabalho está em [`analysis/`](analysis/): 108
+documentos e as ferramentas que os produziram — decodificador de Z80,
+grafo de fluxo, IR, liveness de flags, contratos de pilha.
+
+O que não está lá é a listagem desmontada nem os arquivos do disco.
+[`analysis/README.md`](analysis/README.md) explica a linha.
+
 ---
 
 ## O que ficou de fora

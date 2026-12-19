@@ -20,6 +20,20 @@ src/game/bn_game_map_initial.h
 src/data/bn_font_text.c
 src/data/bn_font_text.h
 
+# A PESQUISA: a prosa entra, o programa nao.
+#
+# analysis/ tem os documentos e as ferramentas que leram o original.
+# O que fica de fora e o que reconstitui o programa de 1987: a
+# listagem desmontada, os arquivos do disco, e os JSON dos relatorios
+# - estes porque campos como "mnemonic" carregam as instrucoes.
+# Os resumos em Markdown ao lado deles ficam.
+analysis/reference/
+analysis/assets/
+analysis/legacy-demos/
+analysis/reports/*.json
+*.asm
+*.sym
+
 # Qualquer arquivo do disco original que alguem deixe cair aqui.
 *.PRG
 *.RFF
